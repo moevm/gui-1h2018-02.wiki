@@ -20,7 +20,7 @@ PlayVital
    *   Загрузка и воспроизведение аудио файлов mp3 формата
  * Более глубокое редактирование аудио (перемотка, громкость и т.п.)
 # Архитектура приложения
-### ![](https://github.com/moevm/gui-1h2018-02/blob/master/Untitled%20Diagra.png?raw=true)
+### ![](https://github.com/moevm/gui-1h2018-02/blob/master/Untitled%20Diagram1.png?raw=true)
     * View - графическое отображение приложения
     * model - загрузка и чтение mp3 файла
     * Controller - сохранение полученного результата(текущего плей-листа)
